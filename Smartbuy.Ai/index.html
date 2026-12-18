@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="SmartBuy AI helps shoppers compare product value and gives sellers a clearer view of marketplace economics.">
+  <title>SmartBuy AI — Buy with a sharper edge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline"><span class="pulse"></span> SMARTBUY INTELLIGENCE / INDIA EDITION <span class="topline-right">DEMO ENVIRONMENT · SAMPLE DATA</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" data-view="discover" aria-label="SmartBuy AI home"><span class="brand-mark">S<span>+</span></span><span>SMARTBUY<span class="orange">AI</span><small>COMMERCE, WITH CLARITY.</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="discover">Discover</button>
+      <button class="nav-link" data-view="insights">Insights</button>
+      <button class="nav-link" data-view="seller">Seller studio</button>
+    </nav>
+    <div class="header-actions">
+      <span class="status"><i></i> Demo mode</span>
+      <button class="cart-trigger" id="open-cart" aria-label="Open cart">Bag <b id="cart-count">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="view active" id="view-discover">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>01</span> THE SMARTER WAY TO SHOP</p>
+          <h1>Buy better.<br><em>Think sharper.</em></h1>
+          <p class="hero-intro">Price tags tell one story. The real cost tells another. Compare offers, understand price movement and make your next purchase with confidence.</p>
+          <div class="hero-actions"><a href="#catalog" class="button button-orange">Explore products <span>↗</span></a><button class="text-button" data-view="insights">See how it works <span>→</span></button></div>
+          <div class="hero-proof"><div><strong>03</strong><span>marketplaces<br>in demo data</span></div><div><strong>08</strong><span>sample products<br>to explore</span></div><div><strong>01</strong><span>clearer buying<br>decision</span></div></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract orange and black graphic">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-disc"></div>
+          <div class="art-card"><span class="mini-label">VALUE SIGNAL / 001</span><strong>₹</strong><span>Look beyond<br>the listing price.</span><i>↗</i></div>
+          <div class="art-number">S<span>/</span>01</div>
+          <div class="art-caption">THE PRICE<br>IS JUST THE START.</div>
+        </div>
+      </section>
+      <section class="ticker"><div>COMPARE WITH CONTEXT <b>✳</b> SHOP WITH INTENTION <b>✳</b> SELL WITH INSIGHT <b>✳</b> COMPARE WITH CONTEXT <b>✳</b> SHOP WITH INTENTION <b>✳</b></div></section>
+      <section class="catalog section-wrap" id="catalog">
+        <div class="section-heading"><div><p class="eyebrow"><span>02</span> THE SHORTLIST</p><h2>Find your next <em>good buy.</em></h2></div><p class="section-note">Explore a curated demo catalogue. Prices and offers are illustrative, not live marketplace quotes.</p></div>
+        <div class="catalog-tools"><label class="searchbox"><span>⌕</span><input id="search-input" type="search" placeholder="Search products or brands..." aria-label="Search products"></label><div class="filters" id="category-filters"><button class="filter active" data-category="All">All products</button><button class="filter" data-category="Phones">Phones</button><button class="filter" data-category="Audio">Audio</button><button class="filter" data-category="Computing">Computing</button><button class="filter" data-category="Home">Home</button></div></div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+      <section class="manifesto section-wrap"><div class="manifesto-mark">S<span>+</span></div><div><p class="eyebrow"><span>03</span> THE SMARTBUY PRINCIPLE</p><h2>Less guesswork.<br><em>More good decisions.</em></h2></div><p>We bring price, delivery and seller economics into one view—so the number that matters is the one you actually pay, or earn.</p></section>
+    </section>
+
+    <section class="view" id="view-insights">
+      <section class="page-hero"><p class="eyebrow"><span>04</span> SIGNALS, NOT NOISE</p><h1>See the market<br><em>from another angle.</em></h1><p>Understand how a listing becomes a buying decision: compare the full checkout cost, read price context and act with better information.</p></section>
+      <section class="section-wrap insights-layout">
+        <article class="insight-feature"><span class="eyebrow">THE DECISION LOOP</span><div class="loop"><div><b>01</b><strong>Compare</strong><small>Price + discount + delivery</small></div><span>→</span><div><b>02</b><strong>Understand</strong><small>History + trend context</small></div><span>→</span><div><b>03</b><strong>Choose</strong><small>Buy, wait or verify</small></div></div></article>
+        <div class="metric-grid"><article class="metric"><span>Marketplace examples</span><strong>03</strong><small>Amazon · Flipkart · Meesho</small></article><article class="metric"><span>Cost components</span><strong>03</strong><small>Listing · discount · delivery</small></article><article class="metric"><span>Seller cost inputs</span><strong>08</strong><small>From product cost to tax</small></article><article class="metric"><span>Decision outcomes</span><strong>03</strong><small>Buy · wait · verify</small></article></div>
+      </section>
+      <section class="section-wrap split-section"><div><p class="eyebrow"><span>05</span> A CLEARER NUMBER</p><h2>Listed price is not<br><em>the final price.</em></h2></div><div class="formula-card"><span>DEMO CHECKOUT FORMULA</span><strong>Listing price</strong><i>− instant discount</i><i>+ delivery charge</i><hr><b>= estimated checkout cost</b><small>Illustrative calculation. Confirm the final amount on the marketplace before buying.</small></div></section>
+    </section>
+
+    <section class="view" id="view-seller">
+      <section class="page-hero seller-hero"><p class="eyebrow"><span>06</span> FOR THE PEOPLE WHO SELL</p><h1>Know your margin.<br><em>Own your next move.</em></h1><p>A compact seller workspace for understanding inventory, competitor context and the costs behind every sale.</p></section>
+      <section class="section-wrap seller-grid"><article class="seller-panel"><p class="eyebrow">MARGIN ESTIMATOR</p><h2>What stays after<br><em>the sale?</em></h2><div class="field-grid"><label>Selling price (₹)<input id="sell-price" type="number" value="2499" min="0"></label><label>Product cost (₹)<input id="product-cost" type="number" value="1450" min="0"></label><label>Marketplace fee (₹)<input id="market-fee" type="number" value="250" min="0"></label><label>Shipping + packing (₹)<input id="ship-cost" type="number" value="90" min="0"></label></div><button class="button button-orange" id="calculate-margin">Calculate margin <span>↗</span></button><div class="margin-result"><span>ESTIMATED CONTRIBUTION</span><strong id="margin-value">₹709</strong><small id="margin-percent">28.4% of selling price · demo estimate</small></div></article><article class="seller-panel dark-panel"><p class="eyebrow">SELLER CHECKLIST</p><h2>Small details.<br><em>Stronger control.</em></h2><ul class="seller-list"><li><b>01</b><span><strong>Track landed cost</strong><small>Include shipping, packaging and platform fees.</small></span></li><li><b>02</b><span><strong>Watch competitor prices</strong><small>Compare like-for-like products and delivery.</small></span></li><li><b>03</b><span><strong>Plan inventory</strong><small>Use demand signals as estimates, not guarantees.</small></span></li></ul></article></section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-top"><a class="brand" href="#" data-view="discover"><span class="brand-mark">S<span>+</span></span><span>SMARTBUY<span class="orange">AI</span><small>COMMERCE, WITH CLARITY.</small></span></a><p>Built to make commerce decisions easier to see.</p></div><div class="footer-bottom"><span>© 2026 SMARTBUY AI · DEMO PROJECT</span><span>PROJECT TEAM <b>KUNDAN RAJAK</b> · <b>ANURAG SINGH</b></span><span>DEMO DATA ONLY</span></div></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">YOUR SHORTLIST</p><h2>Shopping bag <span id="drawer-count">0</span></h2></div><button class="close-button" id="close-cart" aria-label="Close cart">×</button></div><div class="cart-items" id="cart-items"><p class="empty-cart">Your bag is empty. Add a product to start comparing.</p></div><div class="drawer-foot"><div><span>Estimated subtotal</span><strong id="cart-total">₹0</strong></div><small>Demo prices only. No purchase or payment is processed.</small></div></aside>
+
+  <div class="modal-backdrop" id="product-modal"><section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="close-button modal-close" id="close-modal" aria-label="Close">×</button><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

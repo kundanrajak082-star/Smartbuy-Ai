@@ -1,0 +1,9 @@
+{
+  "name": "smartbuy-ai",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Black-and-orange SmartBuy AI commerce demo",
+  "scripts": {
+    "serve": "python -m http.server 3000"
+  }
+}
